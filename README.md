@@ -1,0 +1,1 @@
+# my-beamer-template
